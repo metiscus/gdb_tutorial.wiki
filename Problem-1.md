@@ -24,14 +24,14 @@ Now run the program under execution with the run command.
 > GDB stops execution when the crash is detected and indicates the type of crash (SIGSEGV) and the location of the crash (the main function located at problem_1.c:11) and also displays the line of source code that caused the crash.
 Looking at the source code for the main function reveals the cause of the crash.
 
-`7	int main(int argc, char** argv)`
-`8	{`
-`9	    int *pointer = 0;`
-`10`
-`11	    printf("The number is: %d\n", *pointer);`
-`12`
-`13	    return 0;`
-`14	}`
+`7	int main(int argc, char** argv)
+8	{
+9	    int *pointer = 0;
+10
+11	    printf("The number is: %d\n", *pointer);
+12
+13	    return 0;
+14	}'
 
 It is clear from this that the printf function is attempting to dereference a pointer with a null value. The memory address 0 is not within the address space of any program on a typical computer so 0 is an invalid memory access which causes a segmentation fault or SIGSEGV.
 
