@@ -6,10 +6,14 @@
 
 ## Instructions
 Run problem_1 and observe that it crashes:
+
 > ./problem_1 
 > [1]    18489 segmentation fault (core dumped)  ./problem_1
+
 So we are presented with a binary that is crashing when we run it. Let’s try to make it crash under debug. Launch gdb as follows:
+
 `gdb ./problem_1`
+
 Now run the program under execution with the run command.
 `(gdb) run`
 > Starting program: problem_1 
